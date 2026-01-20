@@ -1,3 +1,124 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-1",
+      "description": "Profile picture of Alex Doe",
+      "imageUrl": "https://images.unsplash.com/photo-1651342997325-a5326de3da6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwb3J0cmFpdCUyMHBlcnNvbnxlbnwwfHx8fDE3Njg3NjQ2MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portrait person"
+    },
+    {
+      "id": "user-2",
+      "description": "Profile picture of Jane Smith",
+      "imageUrl": "https://images.unsplash.com/photo-1616002411355-49593fd89721?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMGZhY2V8ZW58MHx8fHwxNzY4NzgzNDM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman face"
+    },
+    {
+      "id": "user-3",
+      "description": "Profile picture of Sam Wilson",
+      "imageUrl": "https://images.unsplash.com/photo-1562124638-724e13052daf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc2ODg0MzIzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man smiling"
+    },
+    {
+      "id": "user-4",
+      "description": "Profile picture of Casey Jordan",
+      "imageUrl": "https://images.unsplash.com/photo-1630621656432-30469f62dfc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBtb2RlbHxlbnwwfHx8fDE3Njg4MzQxNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person model"
+    },
+    {
+      "id": "user-5",
+      "description": "Profile picture of Taylor Root",
+      "imageUrl": "https://images.unsplash.com/photo-1688566842774-1ddd1d6ffd8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYWNlJTIwc21pbGluZ3xlbnwwfHx8fDE3Njg4Mjg1NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "face smiling"
+    },
+    {
+      "id": "post-1",
+      "description": "A beautiful mountain landscape at sunrise.",
+      "imageUrl": "https://images.unsplash.com/photo-1601281426795-9fedf41df8d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb3VudGFpbiUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3Njg4MDk5OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain landscape"
+    },
+    {
+      "id": "post-2",
+      "description": "A close-up of a delicious plate of pasta.",
+      "imageUrl": "https://images.unsplash.com/photo-1723906012573-6513af5a986c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmb29kJTIwcGFzdGF8ZW58MHx8fHwxNzY4ODY3ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food pasta"
+    },
+    {
+      "id": "post-3",
+      "description": "A city skyline at night with glittering lights.",
+      "imageUrl": "https://images.unsplash.com/photo-1601042879364-f3947d3f9c16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaXR5JTIwbmlnaHR8ZW58MHx8fHwxNzY4ODY3MDE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city night"
+    },
+    {
+      "id": "post-4",
+      "description": "A person hiking on a forest trail.",
+      "imageUrl": "https://images.unsplash.com/photo-1713323738386-12d82fe87db4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoaWtpbmclMjBmb3Jlc3R8ZW58MHx8fHwxNzY4ODY3ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hiking forest"
+    },
+    {
+      "id": "post-5",
+      "description": "A cute puppy playing in a field of grass.",
+      "imageUrl": "https://images.unsplash.com/photo-1587402092301-725e37c70fd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjdXRlJTIwcHVwcHl8ZW58MHx8fHwxNzY4ODY3ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cute puppy"
+    },
+    {
+      "id": "post-6",
+      "description": "Abstract architectural details of a modern building.",
+      "imageUrl": "https://images.unsplash.com/photo-1519662978799-2f05096d3636?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzY4ODM4NzEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern architecture"
+    },
+    {
+      "id": "post-7",
+      "description": "A serene beach with turquoise water.",
+      "imageUrl": "https://images.unsplash.com/photo-1672841828459-bc913fdcd995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiZWFjaCUyMHRyb3BpY2FsfGVufDB8fHx8MTc2ODg0NDgzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach tropical"
+    },
+    {
+      "id": "post-8",
+      "description": "A vibrant street art mural.",
+      "imageUrl": "https://images.unsplash.com/photo-1487452066049-a710f7296400?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdHJlZXQlMjBhcnR8ZW58MHx8fHwxNzY4ODUzNDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street art"
+    },
+    {
+      "id": "post-9",
+      "description": "A person working on a laptop in a cozy cafe.",
+      "imageUrl": "https://images.unsplash.com/photo-1715858535129-67eeefa1c876?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYWZlJTIwd29ya2luZ3xlbnwwfHx8fDE3Njg4Njc4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cafe working"
+    },
+    {
+      "id": "post-10",
+      "description": "A cat sleeping in a sunbeam.",
+      "imageUrl": "https://images.unsplash.com/photo-1609779361564-b34f8d6399ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXQlMjBzbGVlcGluZ3xlbnwwfHx8fDE3Njg3NTQ5MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cat sleeping"
+    },
+    {
+      "id": "post-11",
+      "description": "A field of wildflowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1658550893603-935a5314e4d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3aWxkZmxvd2VycyUyMGZpZWxkfGVufDB8fHx8MTc2ODgwODgzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wildflowers field"
+    },
+    {
+      "id": "post-12",
+      "description": "A desert landscape with cacti.",
+      "imageUrl": "https://images.unsplash.com/photo-1517025423291-770fb99ae547?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZXNlcnQlMjBjYWN0dXN8ZW58MHx8fHwxNzY4NzU1NTcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert cactus"
+    },
+    {
+      "id": "post-13",
+      "description": "A stack of old books.",
+      "imageUrl": "https://images.unsplash.com/photo-1554906493-4812e307243d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxib29rcyUyMGxpYnJhcnl8ZW58MHx8fHwxNzY4Nzg2NjE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "books library"
+    },
+    {
+      "id": "post-14",
+      "description": "A person surfing a large wave.",
+      "imageUrl": "https://images.unsplash.com/photo-1575460110246-3d85937a40e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdXJmaW5nJTIwd2F2ZXxlbnwwfHx8fDE3Njg4Njc4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "surfing wave"
+    },
+    {
+      "id": "post-15",
+      "description": "A colorful hot air balloon festival.",
+      "imageUrl": "https://images.unsplash.com/photo-1701616857654-8c56b923d80c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob3QtYWlyJTIwYmFsbG9vbnN8ZW58MHx8fHwxNzY4ODQ4MTc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hot-air balloons"
+    }
+  ]
 }
